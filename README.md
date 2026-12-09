@@ -672,4 +672,8 @@
 |  |
 | ------- |
 | [0459-repeated-substring-pattern](https://github.com/rajarajeshvar/Leetcode/tree/master/0459-repeated-substring-pattern) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/rajarajeshvar/Leetcode/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
