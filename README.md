@@ -222,6 +222,7 @@
 | [0035-search-insert-position](https://github.com/rajarajeshvar/Leetcode/tree/master/0035-search-insert-position) |
 | [0041-first-missing-positive](https://github.com/rajarajeshvar/Leetcode/tree/master/0041-first-missing-positive) |
 | [0049-group-anagrams](https://github.com/rajarajeshvar/Leetcode/tree/master/0049-group-anagrams) |
+| [0053-maximum-subarray](https://github.com/rajarajeshvar/Leetcode/tree/master/0053-maximum-subarray) |
 | [0056-merge-intervals](https://github.com/rajarajeshvar/Leetcode/tree/master/0056-merge-intervals) |
 | [0074-search-a-2d-matrix](https://github.com/rajarajeshvar/Leetcode/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/rajarajeshvar/Leetcode/tree/master/0075-sort-colors) |
@@ -414,6 +415,7 @@
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/rajarajeshvar/Leetcode/tree/master/0004-median-of-two-sorted-arrays) |
+| [0053-maximum-subarray](https://github.com/rajarajeshvar/Leetcode/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/rajarajeshvar/Leetcode/tree/master/0169-majority-element) |
 | [0190-reverse-bits](https://github.com/rajarajeshvar/Leetcode/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/rajarajeshvar/Leetcode/tree/master/0191-number-of-1-bits) |
@@ -447,6 +449,7 @@
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/rajarajeshvar/Leetcode/tree/master/0005-longest-palindromic-substring) |
+| [0053-maximum-subarray](https://github.com/rajarajeshvar/Leetcode/tree/master/0053-maximum-subarray) |
 | [0152-maximum-product-subarray](https://github.com/rajarajeshvar/Leetcode/tree/master/0152-maximum-product-subarray) |
 | [0338-counting-bits](https://github.com/rajarajeshvar/Leetcode/tree/master/0338-counting-bits) |
 | [0357-count-numbers-with-unique-digits](https://github.com/rajarajeshvar/Leetcode/tree/master/0357-count-numbers-with-unique-digits) |
