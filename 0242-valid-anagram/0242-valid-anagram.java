@@ -7,10 +7,9 @@ class Solution {
         }
         for(int i=0;i<s.length();i++){
             pq1.add(s.charAt(i));
-        }
-        for(int i=0;i<t.length();i++){
             pq2.add(t.charAt(i));
         }
+        
         for(int i=0;i<t.length();i++){
             if(!pq1.poll().equals(pq2.poll())){
                 return false;
