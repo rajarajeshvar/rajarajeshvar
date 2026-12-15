@@ -750,6 +750,7 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/rajarajeshvar/Leetcode/tree/master/0020-valid-parentheses) |
+| [0155-min-stack](https://github.com/rajarajeshvar/Leetcode/tree/master/0155-min-stack) |
 | [0234-palindrome-linked-list](https://github.com/rajarajeshvar/Leetcode/tree/master/0234-palindrome-linked-list) |
 ## Floyd's Cycle Finding Algorithm
 |  |
@@ -759,4 +760,8 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/rajarajeshvar/Leetcode/tree/master/0020-valid-parentheses) |
+## Design
+|  |
+| ------- |
+| [0155-min-stack](https://github.com/rajarajeshvar/Leetcode/tree/master/0155-min-stack) |
 <!---LeetCode Topics End-->
