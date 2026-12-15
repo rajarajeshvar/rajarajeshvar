@@ -84,6 +84,7 @@
 | [0006-zigzag-conversion](https://github.com/rajarajeshvar/Leetcode/tree/master/0006-zigzag-conversion) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/rajarajeshvar/Leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0020-valid-parentheses](https://github.com/rajarajeshvar/Leetcode/tree/master/0020-valid-parentheses) |
+| [0032-longest-valid-parentheses](https://github.com/rajarajeshvar/Leetcode/tree/master/0032-longest-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/rajarajeshvar/Leetcode/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/rajarajeshvar/Leetcode/tree/master/0058-length-of-last-word) |
 | [0067-add-binary](https://github.com/rajarajeshvar/Leetcode/tree/master/0067-add-binary) |
@@ -495,6 +496,7 @@
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/rajarajeshvar/Leetcode/tree/master/0005-longest-palindromic-substring) |
+| [0032-longest-valid-parentheses](https://github.com/rajarajeshvar/Leetcode/tree/master/0032-longest-valid-parentheses) |
 | [0053-maximum-subarray](https://github.com/rajarajeshvar/Leetcode/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/rajarajeshvar/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0152-maximum-product-subarray](https://github.com/rajarajeshvar/Leetcode/tree/master/0152-maximum-product-subarray) |
@@ -750,6 +752,7 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/rajarajeshvar/Leetcode/tree/master/0020-valid-parentheses) |
+| [0032-longest-valid-parentheses](https://github.com/rajarajeshvar/Leetcode/tree/master/0032-longest-valid-parentheses) |
 | [0155-min-stack](https://github.com/rajarajeshvar/Leetcode/tree/master/0155-min-stack) |
 | [0234-palindrome-linked-list](https://github.com/rajarajeshvar/Leetcode/tree/master/0234-palindrome-linked-list) |
 ## Floyd's Cycle Finding Algorithm
@@ -760,6 +763,7 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/rajarajeshvar/Leetcode/tree/master/0020-valid-parentheses) |
+| [0032-longest-valid-parentheses](https://github.com/rajarajeshvar/Leetcode/tree/master/0032-longest-valid-parentheses) |
 ## Design
 |  |
 | ------- |
