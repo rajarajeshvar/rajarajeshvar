@@ -137,6 +137,7 @@
 | [0019-remove-nth-node-from-end-of-list](https://github.com/rajarajeshvar/Leetcode/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0027-remove-element](https://github.com/rajarajeshvar/Leetcode/tree/master/0027-remove-element) |
 | [0031-next-permutation](https://github.com/rajarajeshvar/Leetcode/tree/master/0031-next-permutation) |
+| [0042-trapping-rain-water](https://github.com/rajarajeshvar/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/rajarajeshvar/Leetcode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/rajarajeshvar/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/rajarajeshvar/Leetcode/tree/master/0125-valid-palindrome) |
@@ -239,6 +240,7 @@
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/rajarajeshvar/Leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/rajarajeshvar/Leetcode/tree/master/0035-search-insert-position) |
 | [0041-first-missing-positive](https://github.com/rajarajeshvar/Leetcode/tree/master/0041-first-missing-positive) |
+| [0042-trapping-rain-water](https://github.com/rajarajeshvar/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0049-group-anagrams](https://github.com/rajarajeshvar/Leetcode/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/rajarajeshvar/Leetcode/tree/master/0053-maximum-subarray) |
 | [0056-merge-intervals](https://github.com/rajarajeshvar/Leetcode/tree/master/0056-merge-intervals) |
@@ -497,6 +499,7 @@
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/rajarajeshvar/Leetcode/tree/master/0005-longest-palindromic-substring) |
 | [0032-longest-valid-parentheses](https://github.com/rajarajeshvar/Leetcode/tree/master/0032-longest-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/rajarajeshvar/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/rajarajeshvar/Leetcode/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/rajarajeshvar/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0152-maximum-product-subarray](https://github.com/rajarajeshvar/Leetcode/tree/master/0152-maximum-product-subarray) |
@@ -753,6 +756,7 @@
 | ------- |
 | [0020-valid-parentheses](https://github.com/rajarajeshvar/Leetcode/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/rajarajeshvar/Leetcode/tree/master/0032-longest-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/rajarajeshvar/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0155-min-stack](https://github.com/rajarajeshvar/Leetcode/tree/master/0155-min-stack) |
 | [0234-palindrome-linked-list](https://github.com/rajarajeshvar/Leetcode/tree/master/0234-palindrome-linked-list) |
 ## Floyd's Cycle Finding Algorithm
@@ -768,4 +772,8 @@
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/rajarajeshvar/Leetcode/tree/master/0155-min-stack) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/rajarajeshvar/Leetcode/tree/master/0042-trapping-rain-water) |
 <!---LeetCode Topics End-->
