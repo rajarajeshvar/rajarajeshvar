@@ -250,6 +250,7 @@
 | [0056-merge-intervals](https://github.com/rajarajeshvar/Leetcode/tree/master/0056-merge-intervals) |
 | [0074-search-a-2d-matrix](https://github.com/rajarajeshvar/Leetcode/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/rajarajeshvar/Leetcode/tree/master/0075-sort-colors) |
+| [0078-subsets](https://github.com/rajarajeshvar/Leetcode/tree/master/0078-subsets) |
 | [0088-merge-sorted-array](https://github.com/rajarajeshvar/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/rajarajeshvar/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/rajarajeshvar/Leetcode/tree/master/0136-single-number) |
@@ -409,6 +410,7 @@
 | ------- |
 | [0029-divide-two-integers](https://github.com/rajarajeshvar/Leetcode/tree/master/0029-divide-two-integers) |
 | [0067-add-binary](https://github.com/rajarajeshvar/Leetcode/tree/master/0067-add-binary) |
+| [0078-subsets](https://github.com/rajarajeshvar/Leetcode/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/rajarajeshvar/Leetcode/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/rajarajeshvar/Leetcode/tree/master/0137-single-number-ii) |
 | [0190-reverse-bits](https://github.com/rajarajeshvar/Leetcode/tree/master/0190-reverse-bits) |
@@ -599,6 +601,7 @@
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/rajarajeshvar/Leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0078-subsets](https://github.com/rajarajeshvar/Leetcode/tree/master/0078-subsets) |
 | [0357-count-numbers-with-unique-digits](https://github.com/rajarajeshvar/Leetcode/tree/master/0357-count-numbers-with-unique-digits) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/rajarajeshvar/Leetcode/tree/master/3348-smallest-divisible-digit-product-ii) |
 ## Prefix Sum
