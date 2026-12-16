@@ -3,7 +3,6 @@ class Solution {
         Stack<Integer> st= new Stack<>();
         int n=temperatures.length;
         int[] arr=new int[n];
-        int count=0;
         for(int i=n-1;i>=0;i--){
             while(!st.isEmpty() && temperatures[st.peek()]<=temperatures[i]){
                 st.pop();
