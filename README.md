@@ -97,6 +97,7 @@
 | [0387-first-unique-character-in-a-string](https://github.com/rajarajeshvar/Leetcode/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/rajarajeshvar/Leetcode/tree/master/0389-find-the-difference) |
 | [0392-is-subsequence](https://github.com/rajarajeshvar/Leetcode/tree/master/0392-is-subsequence) |
+| [0402-remove-k-digits](https://github.com/rajarajeshvar/Leetcode/tree/master/0402-remove-k-digits) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/rajarajeshvar/Leetcode/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0412-fizz-buzz](https://github.com/rajarajeshvar/Leetcode/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/rajarajeshvar/Leetcode/tree/master/0415-add-strings) |
@@ -632,6 +633,7 @@
 | ------- |
 | [0011-container-with-most-water](https://github.com/rajarajeshvar/Leetcode/tree/master/0011-container-with-most-water) |
 | [0334-increasing-triplet-subsequence](https://github.com/rajarajeshvar/Leetcode/tree/master/0334-increasing-triplet-subsequence) |
+| [0402-remove-k-digits](https://github.com/rajarajeshvar/Leetcode/tree/master/0402-remove-k-digits) |
 | [0455-assign-cookies](https://github.com/rajarajeshvar/Leetcode/tree/master/0455-assign-cookies) |
 | [0605-can-place-flowers](https://github.com/rajarajeshvar/Leetcode/tree/master/0605-can-place-flowers) |
 | [1386-cinema-seat-allocation](https://github.com/rajarajeshvar/Leetcode/tree/master/1386-cinema-seat-allocation) |
@@ -766,6 +768,7 @@
 | [0042-trapping-rain-water](https://github.com/rajarajeshvar/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0155-min-stack](https://github.com/rajarajeshvar/Leetcode/tree/master/0155-min-stack) |
 | [0234-palindrome-linked-list](https://github.com/rajarajeshvar/Leetcode/tree/master/0234-palindrome-linked-list) |
+| [0402-remove-k-digits](https://github.com/rajarajeshvar/Leetcode/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/rajarajeshvar/Leetcode/tree/master/0496-next-greater-element-i) |
 | [0739-daily-temperatures](https://github.com/rajarajeshvar/Leetcode/tree/master/0739-daily-temperatures) |
 ## Floyd's Cycle Finding Algorithm
@@ -785,6 +788,7 @@
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/rajarajeshvar/Leetcode/tree/master/0042-trapping-rain-water) |
+| [0402-remove-k-digits](https://github.com/rajarajeshvar/Leetcode/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/rajarajeshvar/Leetcode/tree/master/0496-next-greater-element-i) |
 | [0739-daily-temperatures](https://github.com/rajarajeshvar/Leetcode/tree/master/0739-daily-temperatures) |
 <!---LeetCode Topics End-->
