@@ -336,6 +336,7 @@
 | [3718-smallest-missing-multiple-of-k](https://github.com/rajarajeshvar/Leetcode/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3731-find-missing-elements](https://github.com/rajarajeshvar/Leetcode/tree/master/3731-find-missing-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/rajarajeshvar/Leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3835-count-subarrays-with-cost-less-than-or-equal-to-k](https://github.com/rajarajeshvar/Leetcode/tree/master/3835-count-subarrays-with-cost-less-than-or-equal-to-k) |
 | [3875-construct-uniform-parity-array-i](https://github.com/rajarajeshvar/Leetcode/tree/master/3875-construct-uniform-parity-array-i) |
 | [3904-smallest-stable-index-ii](https://github.com/rajarajeshvar/Leetcode/tree/master/3904-smallest-stable-index-ii) |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/rajarajeshvar/Leetcode/tree/master/3942-minimum-operations-to-sort-a-permutation) |
@@ -681,6 +682,7 @@
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/rajarajeshvar/Leetcode/tree/master/0239-sliding-window-maximum) |
 | [0387-first-unique-character-in-a-string](https://github.com/rajarajeshvar/Leetcode/tree/master/0387-first-unique-character-in-a-string) |
+| [3835-count-subarrays-with-cost-less-than-or-equal-to-k](https://github.com/rajarajeshvar/Leetcode/tree/master/3835-count-subarrays-with-cost-less-than-or-equal-to-k) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -813,6 +815,7 @@
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/rajarajeshvar/Leetcode/tree/master/0239-sliding-window-maximum) |
+| [3835-count-subarrays-with-cost-less-than-or-equal-to-k](https://github.com/rajarajeshvar/Leetcode/tree/master/3835-count-subarrays-with-cost-less-than-or-equal-to-k) |
 ## Range Minimum/Maximum Query
 |  |
 | ------- |
