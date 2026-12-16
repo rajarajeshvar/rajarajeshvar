@@ -274,6 +274,7 @@
 | [0442-find-all-duplicates-in-an-array](https://github.com/rajarajeshvar/Leetcode/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/rajarajeshvar/Leetcode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0455-assign-cookies](https://github.com/rajarajeshvar/Leetcode/tree/master/0455-assign-cookies) |
+| [0456-132-pattern](https://github.com/rajarajeshvar/Leetcode/tree/master/0456-132-pattern) |
 | [0485-max-consecutive-ones](https://github.com/rajarajeshvar/Leetcode/tree/master/0485-max-consecutive-ones) |
 | [0486-predict-the-winner](https://github.com/rajarajeshvar/Leetcode/tree/master/0486-predict-the-winner) |
 | [0496-next-greater-element-i](https://github.com/rajarajeshvar/Leetcode/tree/master/0496-next-greater-element-i) |
@@ -395,6 +396,7 @@
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/rajarajeshvar/Leetcode/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0400-nth-digit](https://github.com/rajarajeshvar/Leetcode/tree/master/0400-nth-digit) |
 | [0441-arranging-coins](https://github.com/rajarajeshvar/Leetcode/tree/master/0441-arranging-coins) |
+| [0456-132-pattern](https://github.com/rajarajeshvar/Leetcode/tree/master/0456-132-pattern) |
 | [0713-subarray-product-less-than-k](https://github.com/rajarajeshvar/Leetcode/tree/master/0713-subarray-product-less-than-k) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/rajarajeshvar/Leetcode/tree/master/0852-peak-index-in-a-mountain-array) |
 | [1004-max-consecutive-ones-iii](https://github.com/rajarajeshvar/Leetcode/tree/master/1004-max-consecutive-ones-iii) |
@@ -735,6 +737,7 @@
 ## Ordered Set
 |  |
 | ------- |
+| [0456-132-pattern](https://github.com/rajarajeshvar/Leetcode/tree/master/0456-132-pattern) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/rajarajeshvar/Leetcode/tree/master/2213-longest-substring-of-one-repeating-character) |
 ## Nim Game
 |  |
@@ -769,6 +772,7 @@
 | [0155-min-stack](https://github.com/rajarajeshvar/Leetcode/tree/master/0155-min-stack) |
 | [0234-palindrome-linked-list](https://github.com/rajarajeshvar/Leetcode/tree/master/0234-palindrome-linked-list) |
 | [0402-remove-k-digits](https://github.com/rajarajeshvar/Leetcode/tree/master/0402-remove-k-digits) |
+| [0456-132-pattern](https://github.com/rajarajeshvar/Leetcode/tree/master/0456-132-pattern) |
 | [0496-next-greater-element-i](https://github.com/rajarajeshvar/Leetcode/tree/master/0496-next-greater-element-i) |
 | [0739-daily-temperatures](https://github.com/rajarajeshvar/Leetcode/tree/master/0739-daily-temperatures) |
 ## Floyd's Cycle Finding Algorithm
@@ -789,6 +793,7 @@
 | ------- |
 | [0042-trapping-rain-water](https://github.com/rajarajeshvar/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0402-remove-k-digits](https://github.com/rajarajeshvar/Leetcode/tree/master/0402-remove-k-digits) |
+| [0456-132-pattern](https://github.com/rajarajeshvar/Leetcode/tree/master/0456-132-pattern) |
 | [0496-next-greater-element-i](https://github.com/rajarajeshvar/Leetcode/tree/master/0496-next-greater-element-i) |
 | [0739-daily-temperatures](https://github.com/rajarajeshvar/Leetcode/tree/master/0739-daily-temperatures) |
 <!---LeetCode Topics End-->
