@@ -246,6 +246,7 @@
 | [0035-search-insert-position](https://github.com/rajarajeshvar/Leetcode/tree/master/0035-search-insert-position) |
 | [0041-first-missing-positive](https://github.com/rajarajeshvar/Leetcode/tree/master/0041-first-missing-positive) |
 | [0042-trapping-rain-water](https://github.com/rajarajeshvar/Leetcode/tree/master/0042-trapping-rain-water) |
+| [0046-permutations](https://github.com/rajarajeshvar/Leetcode/tree/master/0046-permutations) |
 | [0049-group-anagrams](https://github.com/rajarajeshvar/Leetcode/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/rajarajeshvar/Leetcode/tree/master/0053-maximum-subarray) |
 | [0056-merge-intervals](https://github.com/rajarajeshvar/Leetcode/tree/master/0056-merge-intervals) |
@@ -602,6 +603,7 @@
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/rajarajeshvar/Leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0046-permutations](https://github.com/rajarajeshvar/Leetcode/tree/master/0046-permutations) |
 | [0078-subsets](https://github.com/rajarajeshvar/Leetcode/tree/master/0078-subsets) |
 | [0357-count-numbers-with-unique-digits](https://github.com/rajarajeshvar/Leetcode/tree/master/0357-count-numbers-with-unique-digits) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/rajarajeshvar/Leetcode/tree/master/3348-smallest-divisible-digit-product-ii) |
