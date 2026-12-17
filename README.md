@@ -686,6 +686,7 @@
 ## Depth-First Search
 |  |
 | ------- |
+| [0104-maximum-depth-of-binary-tree](https://github.com/rajarajeshvar/Leetcode/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/rajarajeshvar/Leetcode/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [3310-remove-methods-from-project](https://github.com/rajarajeshvar/Leetcode/tree/master/3310-remove-methods-from-project) |
 ## Union-Find
@@ -742,6 +743,7 @@
 ## Breadth-First Search
 |  |
 | ------- |
+| [0104-maximum-depth-of-binary-tree](https://github.com/rajarajeshvar/Leetcode/tree/master/0104-maximum-depth-of-binary-tree) |
 | [3310-remove-methods-from-project](https://github.com/rajarajeshvar/Leetcode/tree/master/3310-remove-methods-from-project) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/rajarajeshvar/Leetcode/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 ## Segment Tree
@@ -820,4 +822,12 @@
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/rajarajeshvar/Leetcode/tree/master/0239-sliding-window-maximum) |
+## Tree
+|  |
+| ------- |
+| [0104-maximum-depth-of-binary-tree](https://github.com/rajarajeshvar/Leetcode/tree/master/0104-maximum-depth-of-binary-tree) |
+## Binary Tree
+|  |
+| ------- |
+| [0104-maximum-depth-of-binary-tree](https://github.com/rajarajeshvar/Leetcode/tree/master/0104-maximum-depth-of-binary-tree) |
 <!---LeetCode Topics End-->
