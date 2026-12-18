@@ -702,16 +702,19 @@
 | [0145-binary-tree-postorder-traversal](https://github.com/rajarajeshvar/Leetcode/tree/master/0145-binary-tree-postorder-traversal) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/rajarajeshvar/Leetcode/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/rajarajeshvar/Leetcode/tree/master/0947-most-stones-removed-with-same-row-or-column) |
+| [1971-find-if-path-exists-in-graph](https://github.com/rajarajeshvar/Leetcode/tree/master/1971-find-if-path-exists-in-graph) |
 | [3310-remove-methods-from-project](https://github.com/rajarajeshvar/Leetcode/tree/master/3310-remove-methods-from-project) |
 ## Union-Find
 |  |
 | ------- |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/rajarajeshvar/Leetcode/tree/master/0947-most-stones-removed-with-same-row-or-column) |
+| [1971-find-if-path-exists-in-graph](https://github.com/rajarajeshvar/Leetcode/tree/master/1971-find-if-path-exists-in-graph) |
 | [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/rajarajeshvar/Leetcode/tree/master/2948-make-lexicographically-smallest-array-by-swapping-elements) |
 ## Graph Theory
 |  |
 | ------- |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/rajarajeshvar/Leetcode/tree/master/0947-most-stones-removed-with-same-row-or-column) |
+| [1971-find-if-path-exists-in-graph](https://github.com/rajarajeshvar/Leetcode/tree/master/1971-find-if-path-exists-in-graph) |
 | [3310-remove-methods-from-project](https://github.com/rajarajeshvar/Leetcode/tree/master/3310-remove-methods-from-project) |
 ## Combinatorics
 |  |
@@ -762,6 +765,7 @@
 | [0104-maximum-depth-of-binary-tree](https://github.com/rajarajeshvar/Leetcode/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/rajarajeshvar/Leetcode/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/rajarajeshvar/Leetcode/tree/master/0112-path-sum) |
+| [1971-find-if-path-exists-in-graph](https://github.com/rajarajeshvar/Leetcode/tree/master/1971-find-if-path-exists-in-graph) |
 | [3310-remove-methods-from-project](https://github.com/rajarajeshvar/Leetcode/tree/master/3310-remove-methods-from-project) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/rajarajeshvar/Leetcode/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 ## Segment Tree
