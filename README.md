@@ -170,6 +170,7 @@
 | ------- |
 | [0007-reverse-integer](https://github.com/rajarajeshvar/Leetcode/tree/master/0007-reverse-integer) |
 | [0029-divide-two-integers](https://github.com/rajarajeshvar/Leetcode/tree/master/0029-divide-two-integers) |
+| [0062-unique-paths](https://github.com/rajarajeshvar/Leetcode/tree/master/0062-unique-paths) |
 | [0067-add-binary](https://github.com/rajarajeshvar/Leetcode/tree/master/0067-add-binary) |
 | [0070-climbing-stairs](https://github.com/rajarajeshvar/Leetcode/tree/master/0070-climbing-stairs) |
 | [0172-factorial-trailing-zeroes](https://github.com/rajarajeshvar/Leetcode/tree/master/0172-factorial-trailing-zeroes) |
@@ -520,6 +521,7 @@
 | [0032-longest-valid-parentheses](https://github.com/rajarajeshvar/Leetcode/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/rajarajeshvar/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/rajarajeshvar/Leetcode/tree/master/0053-maximum-subarray) |
+| [0062-unique-paths](https://github.com/rajarajeshvar/Leetcode/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/rajarajeshvar/Leetcode/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/rajarajeshvar/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0152-maximum-product-subarray](https://github.com/rajarajeshvar/Leetcode/tree/master/0152-maximum-product-subarray) |
@@ -712,6 +714,7 @@
 ## Combinatorics
 |  |
 | ------- |
+| [0062-unique-paths](https://github.com/rajarajeshvar/Leetcode/tree/master/0062-unique-paths) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/rajarajeshvar/Leetcode/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/rajarajeshvar/Leetcode/tree/master/3518-smallest-palindromic-rearrangement-ii) |
 ## Game Theory
