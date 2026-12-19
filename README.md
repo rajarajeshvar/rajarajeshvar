@@ -88,6 +88,7 @@
 | [0049-group-anagrams](https://github.com/rajarajeshvar/Leetcode/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/rajarajeshvar/Leetcode/tree/master/0058-length-of-last-word) |
 | [0067-add-binary](https://github.com/rajarajeshvar/Leetcode/tree/master/0067-add-binary) |
+| [0079-word-search](https://github.com/rajarajeshvar/Leetcode/tree/master/0079-word-search) |
 | [0125-valid-palindrome](https://github.com/rajarajeshvar/Leetcode/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/rajarajeshvar/Leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [0214-shortest-palindrome](https://github.com/rajarajeshvar/Leetcode/tree/master/0214-shortest-palindrome) |
@@ -260,6 +261,7 @@
 | [0074-search-a-2d-matrix](https://github.com/rajarajeshvar/Leetcode/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/rajarajeshvar/Leetcode/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/rajarajeshvar/Leetcode/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/rajarajeshvar/Leetcode/tree/master/0079-word-search) |
 | [0088-merge-sorted-array](https://github.com/rajarajeshvar/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/rajarajeshvar/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/rajarajeshvar/Leetcode/tree/master/0136-single-number) |
@@ -558,6 +560,7 @@
 | ------- |
 | [0054-spiral-matrix](https://github.com/rajarajeshvar/Leetcode/tree/master/0054-spiral-matrix) |
 | [0074-search-a-2d-matrix](https://github.com/rajarajeshvar/Leetcode/tree/master/0074-search-a-2d-matrix) |
+| [0079-word-search](https://github.com/rajarajeshvar/Leetcode/tree/master/0079-word-search) |
 | [0200-number-of-islands](https://github.com/rajarajeshvar/Leetcode/tree/master/0200-number-of-islands) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/rajarajeshvar/Leetcode/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/rajarajeshvar/Leetcode/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
@@ -625,6 +628,7 @@
 | [0039-combination-sum](https://github.com/rajarajeshvar/Leetcode/tree/master/0039-combination-sum) |
 | [0046-permutations](https://github.com/rajarajeshvar/Leetcode/tree/master/0046-permutations) |
 | [0078-subsets](https://github.com/rajarajeshvar/Leetcode/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/rajarajeshvar/Leetcode/tree/master/0079-word-search) |
 | [0357-count-numbers-with-unique-digits](https://github.com/rajarajeshvar/Leetcode/tree/master/0357-count-numbers-with-unique-digits) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/rajarajeshvar/Leetcode/tree/master/3348-smallest-divisible-digit-product-ii) |
 ## Prefix Sum
@@ -703,6 +707,7 @@
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/rajarajeshvar/Leetcode/tree/master/0079-word-search) |
 | [0094-binary-tree-inorder-traversal](https://github.com/rajarajeshvar/Leetcode/tree/master/0094-binary-tree-inorder-traversal) |
 | [0098-validate-binary-search-tree](https://github.com/rajarajeshvar/Leetcode/tree/master/0098-validate-binary-search-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/rajarajeshvar/Leetcode/tree/master/0104-maximum-depth-of-binary-tree) |
