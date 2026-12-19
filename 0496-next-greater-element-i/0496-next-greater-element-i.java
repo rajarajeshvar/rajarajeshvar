@@ -6,15 +6,16 @@ class Solution {
             while(!st.isEmpty() && st.peek()<=nums2[i]){
                 st.pop();
             }
-            if(st.isEmpty()){
-                map.put(nums2[i],-1);
-            }else{
+            if(!st.isEmpty()){
                 map.put(nums2[i],st.peek());
-            }
+            }else{map.put(nums2[i],-1);}
             st.push(nums2[i]);
         }
-            for(int i=0;i<nums1.length;i++){
-                nums1[i]=map.get(nums1[i]);
-            }
-        return nums1;}
+        for(int i=0;i<nums1.length;i++){
+            nums1[i]=map.get(nums1[i]);
+        }
+        return nums1;
+        
+        
+        }
 }
